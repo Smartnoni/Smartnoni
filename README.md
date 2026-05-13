@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Smartnoni
-- 👀 I’m interested in meeting people of different Races,Defi trading in Crypto as well as Football (Soccer)
-- 🌱 I’m currently learning how to navigate web3
+- I'm a technical writer and a footwear Artisan.
 - 💞️ I’m looking to collaborate on anything that can fetch me cool cash!
 - 📫 How to reach me ... smartakanbi@gmail.com
 
